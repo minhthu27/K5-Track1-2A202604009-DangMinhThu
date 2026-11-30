@@ -88,7 +88,7 @@
 |---|---|---|---|
 | Claude (Claude Code, mô hình Claude Sonnet 5.5) | Đọc hướng dẫn lab; tìm nguồn web (TechCrunch, SEC, blog Google, Trustpilot); đề xuất nhiều sản phẩm; soạn bản nháp memo | Chọn sản phẩm: bác NotebookLM vì thuộc danh sách cấm của đề, bỏ Notion vì tôi không dùng AI họp trong đó, chọn **Duolingo**. Đưa luận điểm "Duolingo đi sâu ngách giáo dục, phương pháp, giao diện và thói quen" cho AI đưa vào §3. Duyệt đề xuất trước khi viết | Claude mở lại trang gốc ngày 30/11/2026 để đối chiếu: TechCrunch (30/04/2025, 148 khóa tạo bằng AI); blog Google (26/08/2025); Trustpilot (hiện 1,5/5, 8.241 đánh giá, khác số 1,6/5 lúc tìm đầu tiên nên tôi đã sửa); báo cáo 10-Q quý 3/2026 (64,9 triệu người dùng mỗi ngày, 13,1 triệu thuê bao). Tôi đọc lại kết quả đối chiếu trước khi nộp |
 | Claude (như trên) | Tóm tắt thư cổ đông Q4/2025 và blog Google bằng công cụ đọc trang | Đọc lại các đoạn về chiến lược 2026, biên lợi nhuận gộp và ngôn ngữ hỗ trợ trong bài Google | Đối chiếu với blog Google: lúc ra mắt Practice chưa có người nói tiếng Việt học tiếng Anh, nên §3 lớp 5 ghi đúng như vậy. Con số biên lợi nhuận gộp (từ thư cổ đông) và 1,25 tỷ bài tập (nguồn thứ cấp) tôi ghi là dự báo/ước chừng |
-| Duolingo (dùng thử không cần tài khoản, ngày 30/11/2026; Claude điều khiển trình duyệt trong app trên máy tôi, tôi xem kết quả) | Mở duolingo.com, chọn học tiếng Anh cho người nói tiếng Việt, đi qua các bước chọn mục tiêu, vào bài đầu tiên và làm đúng 1 câu; chụp ảnh | Đối chiếu với trải nghiệm hỏi chatbot một bài tương tự và viết nhận xét bên dưới | Ảnh chụp lưu ở `evidence/screenshots/` (5 ảnh). Chưa thử Roleplay/Video Call vì cần tài khoản trả phí |
+
 
 ### Nhận xét dùng thử: Duolingo so với hỏi chatbot
 
